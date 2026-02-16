@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  preprocess_iac:
+    cmd: python scripts/preprocess/preprocess_stack_iac.py
+    deps:
+    - path: data/raw/the_stack_iac/the_stack_dedup_iac_30.jsonl
+      hash: md5
+      md5: a665d994718e2f368ad22981ecfb0110
+      size: 73276
+    - path: scripts/preprocess/preprocess_stack_iac.py
+      hash: md5
+      md5: 37a13b7100a3ad76f4175c986fcdac14
+      size: 4074
+    outs:
+    - path: data/processed/the_stack_iac/the_stack_iac_clean.jsonl
+      hash: md5
+      md5: 68c822e9d3801f3be169f94a9d749c55
+      size: 77925

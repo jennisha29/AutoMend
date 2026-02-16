@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/**
+data/processed/**
+!data/raw/**/*.dvc
+!data/processed/**/*.dvc
+logs/
+# cache
+.hf_cache/

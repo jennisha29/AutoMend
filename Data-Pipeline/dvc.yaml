@@ -1,0 +1,8 @@
+stages:
+  preprocess_iac:
+    cmd: python scripts/preprocess/preprocess_stack_iac.py
+    deps:
+    - data/raw/the_stack_iac/the_stack_dedup_iac_30.jsonl
+    - scripts/preprocess/preprocess_stack_iac.py
+    outs:
+    - data/processed/the_stack_iac/the_stack_iac_clean.jsonl

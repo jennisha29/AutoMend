@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+Data-Pipeline/data/raw/**
+Data-Pipeline/data/processed/**
+!Data-Pipeline/data/raw/**/*.dvc
+!Data-Pipeline/data/processed/**/*.dvc
+Data-Pipeline/logs/
+Data-Pipeline/.hf_cache/
